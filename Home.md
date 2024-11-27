@@ -1,6 +1,6 @@
 Objetivo: Criar um portfolio
 
-idea principal: para a estética do meu portfolio segui um layout simples, fresco e agradável tentando representar minha propia essencia.
+idea principal: para a estética do meu portfolio segui um layout simples, fresco e agradável tentando representar minha propia essencia. Usei cores suaves de rosa amarelo e verde tentando representar o clásico dango.
 
 mood board
 
