@@ -38,3 +38,8 @@ Interatividade: O conteúdo do projeto é mostrado de maneira animada, com uma t
 
 ![moodboard portfolio](https://github.com/user-attachments/assets/7816c8c8-5e5a-4d55-9a88-106122bdec17)
 
+# **primeira ideia**
+
+![portfolio](https://github.com/user-attachments/assets/b550cbfa-d272-42f9-baf8-8fac4466b263)
+
+
